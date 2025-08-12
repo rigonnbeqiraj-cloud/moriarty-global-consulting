@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark}
+body{@apply bg-ink text-paper font-ui antialiased}
+.container{@apply max-w-7xl mx-auto px-6}
+.card{@apply bg-white/5 border border-white/10 rounded-2xl p-6 shadow-soft}
+.btn{@apply inline-flex items-center justify-center px-5 py-3 rounded-xl font-medium transition}
+.btn-primary{@apply bg-white text-black hover:bg-white/90}
+.btn-ghost{@apply bg-white/5 text-white hover:bg-white/10}
+.badge{@apply text-xs uppercase tracking-wide bg-white/10 border border-white/20 px-2 py-1 rounded}
+hr.divider{@apply border-white/10 my-12}
+kbd.kbd{@apply px-2 py-1 rounded bg-white/10 border border-white/20 text-sm}
